@@ -1,14 +1,14 @@
 Package: orchestrator
-Version: 2026.11.10
+Version: 2026.12.1
 Architecture: amd64
 Maintainer: Kars Barendrecht <18546657+kbarendrecht@users.noreply.github.com>
-Installed-Size: 58385
+Installed-Size: 58783
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/o/orchestrator/Orchestrator_2026.11.10_amd64.deb
-Size: 16453962
-MD5sum: a5a526be5d5d0d5d731e84737e2229b4
-SHA1: 31042cf137f68503c6286a6b7d9ef132b6c421b4
-SHA256: 79e6431da739343ee2e03d0b07bfa86bc4e436f04326189adc67a76d98ceaf0c
+Filename: pool/main/o/orchestrator/Orchestrator_2026.12.1_amd64.deb
+Size: 16573598
+MD5sum: 7195183eb63e2fb212b87865384a3621
+SHA1: 3dbcf90feefa74041bc0e8288d81f3fb89e2a451
+SHA256: b821696282202c551bcc185cbe7f0d2386c4c20bc0ab06b3d388cf4d251e8b0e
 Priority: optional
 Description: Session board for parallel Claude work
  Hosts several Claude Code sessions over one monorepo: a rail of what needs you, a terminal per session, the changed files beside it, and the PRs they end up on.
